@@ -85,12 +85,12 @@ Portable manifest：
 
 本地 staging：
 `/Users/luojiaxuan/Documents/ResearchStudio/data/vision-aware-sst/noise/corruptions/acl6060_dev_v1`
-（约 1.5 GiB）。Canonical reusable copy 是 private HF dataset
+（约 1.5 GiB）。Canonical reusable copy 是 public HF dataset
 [`gavinlaw/slide-aware-sst-controlled-acoustic-dev`](https://huggingface.co/datasets/gavinlaw/slide-aware-sst-controlled-acoustic-dev)，
 immutable commit `d28c499c8845c4991b5ccea27bc9a2ad520f51fa`，tag
 `acl6060-controlled-acoustic-v1-20260801`。远端清单为 75 WAV、5 个
 metadata/card files 和 Hub 自动 `.gitattributes`；tag 回下载的五个 metadata files
-与抽样 WAV 均逐字节匹配本地 staging，repo privacy 已验证为 `private`。
+与抽样 WAV 均逐字节匹配本地 staging，repo 可见性已验证为 `public`。
 
 ## Reproduction
 
